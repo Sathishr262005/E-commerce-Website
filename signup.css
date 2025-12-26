@@ -1,0 +1,62 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Times New Roman', Times, serif;
+}
+.outer{
+    height: 100vh;
+    background: linear-gradient(to right,white,skyblue,blue,rgb(10, 10, 232),blue,skyblue,white);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+form{
+    height: 330px;
+    width: 320px;
+    background-color: white;
+    box-shadow: 0px 2px 4px black;
+    border: none;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+}
+h2{
+    text-align: center;
+    margin-bottom: 10px;
+}
+form>label{
+    font-weight: bold;
+    text-transform: capitalize;
+    margin-bottom: 5px;
+}
+form>input{
+    padding: 7px;
+    background-color: rgb(144, 142, 142);
+    border: none;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    
+}
+button{
+    cursor: pointer;
+    margin-top: 5px;
+    padding: 3px;
+    font-weight: bold;
+    background: linear-gradient(to right,white,skyblue,blue,rgb(10, 10, 232),blue,skyblue,white);
+    color: white;
+    border-radius: 8px;
+    font-size: 20px;
+}
+.stm{
+    display: flex;
+    margin-top: 10px;
+    gap: 32px;
+}
+.stm>a{
+    text-decoration: none;
+    font-weight: bold;
+    color:blue
+}
